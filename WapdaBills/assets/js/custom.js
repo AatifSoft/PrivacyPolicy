@@ -147,10 +147,10 @@ window.java2js = {
         // bill = this.oldParserGetBill(bill);
         bill = newParserGetBill(bill);
 
-        if (bill.errorType === 101 && $("body > h2").text().trim().length > 0) {
+        if (bill.errorType === 101 && $("h2.bill-not-found__title").length > 0) {
             bill.error = true;
             bill.errorType = 1;
-            bill.errorMessage = $("body > h2").text().trim();
+            bill.errorMessage = $("h2.bill-not-found__title").text().trim();
 
             if (bill.errorMessage.length > 0)
                 return bill;
@@ -221,7 +221,6 @@ function newParserGetBill(bill) {
     else {
         parser = parser.industrial;
     }*/
-
 
     if (parser && parser.length > 0) {
         parser.forEach(function (selection, index) {
