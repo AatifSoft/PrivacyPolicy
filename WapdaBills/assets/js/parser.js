@@ -9,6 +9,10 @@ window.js_parser = {
                     "type": "txt_replace",
                     "find": " CR",
                     "replace": ""
+                }, {
+                    "type": "txt_replace",
+                    "find": ",",
+                    "replace": ""
                 }]
             },
             { "name": "bill_month", "index": 1 },
